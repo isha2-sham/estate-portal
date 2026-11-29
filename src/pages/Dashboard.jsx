@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { api } from '../api/client.js';
+import { api, request } from '../api/client.js';
 import { Link } from 'react-router-dom';
 import {
   ResponsiveContainer,
@@ -31,8 +31,8 @@ export default function Dashboard() {
       setError('');
       try {
         const [actData, propData] = await Promise.all([
-          api.getActivity(),
-          api.getProperties({ limit: 50 }),
+          request('/activity'),
+          api.listProperties({ limit: 50 }),
         ]);
 
         setActivities(actData.items || []);
