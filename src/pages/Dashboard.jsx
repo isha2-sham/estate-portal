@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { api, request } from '../api/client.js';
+import { api } from '../api/client.js';
 import { Link } from 'react-router-dom';
 import {
   ResponsiveContainer,
@@ -30,10 +30,15 @@ export default function Dashboard() {
       setLoading(true);
       setError('');
       try {
-        const [actData, propData] = await Promise.all([
-          request('/activity'),
+        const apiBase = (import.meta.env.VITE_API_URL || '/api').replace(/\/$/, '');
+        const [actRes, propData] = await Promise.all([
+          fetch(`${apiBase}/activity`, {
+            headers: { 'x-visitor-id': getVisitorId() },
+          }),
           api.listProperties({ limit: 50 }),
         ]);
+        if (!actRes.ok) throw new Error(`Activity request failed (${actRes.status})`);
+        const actData = await actRes.json();
 
         setActivities(actData.items || []);
         setProperties(propData.items || []);
