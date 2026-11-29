@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { api } from '../api/client.js';
 import { Link } from 'react-router-dom';
 import {
   ResponsiveContainer,
@@ -29,16 +30,10 @@ export default function Dashboard() {
       setLoading(true);
       setError('');
       try {
-        const headers = { 'x-visitor-id': getVisitorId() };
-        const [actRes, propRes] = await Promise.all([
-          fetch('/api/activity', { headers }),
-          fetch('/api/properties?limit=50'),
+        const [actData, propData] = await Promise.all([
+          api.getActivity(),
+          api.getProperties({ limit: 50 }),
         ]);
-
-        if (!actRes.ok || !propRes.ok) throw new Error('Failed to fetch');
-
-        const actData = await actRes.json();
-        const propData = await propRes.json();
 
         setActivities(actData.items || []);
         setProperties(propData.items || []);
