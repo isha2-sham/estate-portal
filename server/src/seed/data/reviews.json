@@ -1,0 +1,499 @@
+[
+  {
+    "propertyId": 1,
+    "name": "Vikram Rao",
+    "rating": 5,
+    "text": "Good natural light and ventilation. The agent was prompt and answered every question about documents.",
+    "weeksAgo": 2
+  },
+  {
+    "propertyId": 1,
+    "name": "Meera Iyer",
+    "rating": 5,
+    "text": "Great connectivity to the main road and the nearby market. Parking is easy even for visitors.",
+    "weeksAgo": 4
+  },
+  {
+    "propertyId": 1,
+    "name": "Rahul Desai",
+    "rating": 4,
+    "text": "Good value compared with similar listings in the area. The construction quality looks solid.",
+    "weeksAgo": 6
+  },
+  {
+    "propertyId": 1,
+    "name": "Ananya Gupta",
+    "rating": 5,
+    "text": "Calm surroundings with schools and a hospital close by. I would recommend it for families.",
+    "weeksAgo": 8
+  },
+  {
+    "propertyId": 2,
+    "name": "Sneha Joshi",
+    "rating": 4,
+    "text": "Great connectivity to the main road and the nearby market. Parking is easy even for visitors.",
+    "weeksAgo": 3
+  },
+  {
+    "propertyId": 2,
+    "name": "Aditya Verma",
+    "rating": 4,
+    "text": "Good value compared with similar listings in the area. The construction quality looks solid.",
+    "weeksAgo": 5
+  },
+  {
+    "propertyId": 2,
+    "name": "Simran Kaur",
+    "rating": 3,
+    "text": "The layout is practical. Maintenance charges are slightly high, but the amenities are decent.",
+    "weeksAgo": 7
+  },
+  {
+    "propertyId": 2,
+    "name": "Vikram Rao",
+    "rating": 4,
+    "text": "Visited on a weekend and the property matched the photos. The neighbourhood feels safe and the building is well maintained.",
+    "weeksAgo": 9
+  },
+  {
+    "propertyId": 3,
+    "name": "Karan Malhotra",
+    "rating": 5,
+    "text": "Good value compared with similar listings in the area. The construction quality looks solid.",
+    "weeksAgo": 1
+  },
+  {
+    "propertyId": 3,
+    "name": "Pooja Bansal",
+    "rating": 5,
+    "text": "Calm surroundings with schools and a hospital close by. I would recommend it for families.",
+    "weeksAgo": 3
+  },
+  {
+    "propertyId": 3,
+    "name": "Imran Sheikh",
+    "rating": 4,
+    "text": "Visited on a weekend and the property matched the photos. The neighbourhood feels safe and the building is well maintained.",
+    "weeksAgo": 5
+  },
+  {
+    "propertyId": 3,
+    "name": "Sneha Joshi",
+    "rating": 5,
+    "text": "Good natural light and ventilation. The agent was prompt and answered every question about documents.",
+    "weeksAgo": 7
+  },
+  {
+    "propertyId": 4,
+    "name": "Meera Iyer",
+    "rating": 4,
+    "text": "Calm surroundings with schools and a hospital close by. I would recommend it for families.",
+    "weeksAgo": 2
+  },
+  {
+    "propertyId": 4,
+    "name": "Rahul Desai",
+    "rating": 4,
+    "text": "Visited on a weekend and the property matched the photos. The neighbourhood feels safe and the building is well maintained.",
+    "weeksAgo": 4
+  },
+  {
+    "propertyId": 4,
+    "name": "Ananya Gupta",
+    "rating": 3,
+    "text": "Nice property overall, though traffic near the main gate gets heavy in the evening.",
+    "weeksAgo": 6
+  },
+  {
+    "propertyId": 4,
+    "name": "Karan Malhotra",
+    "rating": 4,
+    "text": "Great connectivity to the main road and the nearby market. Parking is easy even for visitors.",
+    "weeksAgo": 8
+  },
+  {
+    "propertyId": 5,
+    "name": "Aditya Verma",
+    "rating": 4,
+    "text": "Visited on a weekend and the property matched the photos. The neighbourhood feels safe and the building is well maintained.",
+    "weeksAgo": 3
+  },
+  {
+    "propertyId": 5,
+    "name": "Simran Kaur",
+    "rating": 4,
+    "text": "Good natural light and ventilation. The agent was prompt and answered every question about documents.",
+    "weeksAgo": 5
+  },
+  {
+    "propertyId": 5,
+    "name": "Vikram Rao",
+    "rating": 3,
+    "text": "The layout is practical. Maintenance charges are slightly high, but the amenities are decent.",
+    "weeksAgo": 7
+  },
+  {
+    "propertyId": 5,
+    "name": "Meera Iyer",
+    "rating": 4,
+    "text": "Good value compared with similar listings in the area. The construction quality looks solid.",
+    "weeksAgo": 9
+  },
+  {
+    "propertyId": 6,
+    "name": "Pooja Bansal",
+    "rating": 4,
+    "text": "Good natural light and ventilation. The agent was prompt and answered every question about documents.",
+    "weeksAgo": 1
+  },
+  {
+    "propertyId": 6,
+    "name": "Imran Sheikh",
+    "rating": 4,
+    "text": "Great connectivity to the main road and the nearby market. Parking is easy even for visitors.",
+    "weeksAgo": 3
+  },
+  {
+    "propertyId": 6,
+    "name": "Sneha Joshi",
+    "rating": 3,
+    "text": "Good location. Rooms are a little smaller than expected, but the finishing is fine.",
+    "weeksAgo": 5
+  },
+  {
+    "propertyId": 6,
+    "name": "Aditya Verma",
+    "rating": 4,
+    "text": "Calm surroundings with schools and a hospital close by. I would recommend it for families.",
+    "weeksAgo": 7
+  },
+  {
+    "propertyId": 7,
+    "name": "Rahul Desai",
+    "rating": 5,
+    "text": "Great connectivity to the main road and the nearby market. Parking is easy even for visitors.",
+    "weeksAgo": 2
+  },
+  {
+    "propertyId": 7,
+    "name": "Ananya Gupta",
+    "rating": 5,
+    "text": "Good value compared with similar listings in the area. The construction quality looks solid.",
+    "weeksAgo": 4
+  },
+  {
+    "propertyId": 7,
+    "name": "Karan Malhotra",
+    "rating": 4,
+    "text": "Calm surroundings with schools and a hospital close by. I would recommend it for families.",
+    "weeksAgo": 6
+  },
+  {
+    "propertyId": 7,
+    "name": "Pooja Bansal",
+    "rating": 5,
+    "text": "Visited on a weekend and the property matched the photos. The neighbourhood feels safe and the building is well maintained.",
+    "weeksAgo": 8
+  },
+  {
+    "propertyId": 8,
+    "name": "Simran Kaur",
+    "rating": 4,
+    "text": "Good value compared with similar listings in the area. The construction quality looks solid.",
+    "weeksAgo": 3
+  },
+  {
+    "propertyId": 8,
+    "name": "Vikram Rao",
+    "rating": 4,
+    "text": "Calm surroundings with schools and a hospital close by. I would recommend it for families.",
+    "weeksAgo": 5
+  },
+  {
+    "propertyId": 8,
+    "name": "Meera Iyer",
+    "rating": 3,
+    "text": "The layout is practical. Maintenance charges are slightly high, but the amenities are decent.",
+    "weeksAgo": 7
+  },
+  {
+    "propertyId": 8,
+    "name": "Rahul Desai",
+    "rating": 4,
+    "text": "Good natural light and ventilation. The agent was prompt and answered every question about documents.",
+    "weeksAgo": 9
+  },
+  {
+    "propertyId": 9,
+    "name": "Imran Sheikh",
+    "rating": 5,
+    "text": "Calm surroundings with schools and a hospital close by. I would recommend it for families.",
+    "weeksAgo": 1
+  },
+  {
+    "propertyId": 9,
+    "name": "Sneha Joshi",
+    "rating": 5,
+    "text": "Visited on a weekend and the property matched the photos. The neighbourhood feels safe and the building is well maintained.",
+    "weeksAgo": 3
+  },
+  {
+    "propertyId": 9,
+    "name": "Aditya Verma",
+    "rating": 4,
+    "text": "Good natural light and ventilation. The agent was prompt and answered every question about documents.",
+    "weeksAgo": 5
+  },
+  {
+    "propertyId": 9,
+    "name": "Simran Kaur",
+    "rating": 5,
+    "text": "Great connectivity to the main road and the nearby market. Parking is easy even for visitors.",
+    "weeksAgo": 7
+  },
+  {
+    "propertyId": 10,
+    "name": "Ananya Gupta",
+    "rating": 4,
+    "text": "Visited on a weekend and the property matched the photos. The neighbourhood feels safe and the building is well maintained.",
+    "weeksAgo": 2
+  },
+  {
+    "propertyId": 10,
+    "name": "Karan Malhotra",
+    "rating": 4,
+    "text": "Good natural light and ventilation. The agent was prompt and answered every question about documents.",
+    "weeksAgo": 4
+  },
+  {
+    "propertyId": 10,
+    "name": "Pooja Bansal",
+    "rating": 3,
+    "text": "Nice property overall, though traffic near the main gate gets heavy in the evening.",
+    "weeksAgo": 6
+  },
+  {
+    "propertyId": 10,
+    "name": "Imran Sheikh",
+    "rating": 4,
+    "text": "Good value compared with similar listings in the area. The construction quality looks solid.",
+    "weeksAgo": 8
+  },
+  {
+    "propertyId": 11,
+    "name": "Vikram Rao",
+    "rating": 4,
+    "text": "Good natural light and ventilation. The agent was prompt and answered every question about documents.",
+    "weeksAgo": 3
+  },
+  {
+    "propertyId": 11,
+    "name": "Meera Iyer",
+    "rating": 4,
+    "text": "Great connectivity to the main road and the nearby market. Parking is easy even for visitors.",
+    "weeksAgo": 5
+  },
+  {
+    "propertyId": 11,
+    "name": "Rahul Desai",
+    "rating": 3,
+    "text": "The layout is practical. Maintenance charges are slightly high, but the amenities are decent.",
+    "weeksAgo": 7
+  },
+  {
+    "propertyId": 11,
+    "name": "Ananya Gupta",
+    "rating": 4,
+    "text": "Calm surroundings with schools and a hospital close by. I would recommend it for families.",
+    "weeksAgo": 9
+  },
+  {
+    "propertyId": 12,
+    "name": "Sneha Joshi",
+    "rating": 5,
+    "text": "Great connectivity to the main road and the nearby market. Parking is easy even for visitors.",
+    "weeksAgo": 1
+  },
+  {
+    "propertyId": 12,
+    "name": "Aditya Verma",
+    "rating": 5,
+    "text": "Good value compared with similar listings in the area. The construction quality looks solid.",
+    "weeksAgo": 3
+  },
+  {
+    "propertyId": 12,
+    "name": "Simran Kaur",
+    "rating": 4,
+    "text": "Calm surroundings with schools and a hospital close by. I would recommend it for families.",
+    "weeksAgo": 5
+  },
+  {
+    "propertyId": 12,
+    "name": "Vikram Rao",
+    "rating": 5,
+    "text": "Visited on a weekend and the property matched the photos. The neighbourhood feels safe and the building is well maintained.",
+    "weeksAgo": 7
+  },
+  {
+    "propertyId": 13,
+    "name": "Karan Malhotra",
+    "rating": 5,
+    "text": "Good value compared with similar listings in the area. The construction quality looks solid.",
+    "weeksAgo": 2
+  },
+  {
+    "propertyId": 13,
+    "name": "Pooja Bansal",
+    "rating": 5,
+    "text": "Calm surroundings with schools and a hospital close by. I would recommend it for families.",
+    "weeksAgo": 4
+  },
+  {
+    "propertyId": 13,
+    "name": "Imran Sheikh",
+    "rating": 4,
+    "text": "Visited on a weekend and the property matched the photos. The neighbourhood feels safe and the building is well maintained.",
+    "weeksAgo": 6
+  },
+  {
+    "propertyId": 13,
+    "name": "Sneha Joshi",
+    "rating": 5,
+    "text": "Good natural light and ventilation. The agent was prompt and answered every question about documents.",
+    "weeksAgo": 8
+  },
+  {
+    "propertyId": 14,
+    "name": "Meera Iyer",
+    "rating": 4,
+    "text": "Calm surroundings with schools and a hospital close by. I would recommend it for families.",
+    "weeksAgo": 3
+  },
+  {
+    "propertyId": 14,
+    "name": "Rahul Desai",
+    "rating": 4,
+    "text": "Visited on a weekend and the property matched the photos. The neighbourhood feels safe and the building is well maintained.",
+    "weeksAgo": 5
+  },
+  {
+    "propertyId": 14,
+    "name": "Ananya Gupta",
+    "rating": 3,
+    "text": "The layout is practical. Maintenance charges are slightly high, but the amenities are decent.",
+    "weeksAgo": 7
+  },
+  {
+    "propertyId": 14,
+    "name": "Karan Malhotra",
+    "rating": 4,
+    "text": "Great connectivity to the main road and the nearby market. Parking is easy even for visitors.",
+    "weeksAgo": 9
+  },
+  {
+    "propertyId": 15,
+    "name": "Aditya Verma",
+    "rating": 5,
+    "text": "Visited on a weekend and the property matched the photos. The neighbourhood feels safe and the building is well maintained.",
+    "weeksAgo": 1
+  },
+  {
+    "propertyId": 15,
+    "name": "Simran Kaur",
+    "rating": 5,
+    "text": "Good natural light and ventilation. The agent was prompt and answered every question about documents.",
+    "weeksAgo": 3
+  },
+  {
+    "propertyId": 15,
+    "name": "Vikram Rao",
+    "rating": 4,
+    "text": "Great connectivity to the main road and the nearby market. Parking is easy even for visitors.",
+    "weeksAgo": 5
+  },
+  {
+    "propertyId": 15,
+    "name": "Meera Iyer",
+    "rating": 5,
+    "text": "Good value compared with similar listings in the area. The construction quality looks solid.",
+    "weeksAgo": 7
+  },
+  {
+    "propertyId": 16,
+    "name": "Pooja Bansal",
+    "rating": 4,
+    "text": "Good natural light and ventilation. The agent was prompt and answered every question about documents.",
+    "weeksAgo": 2
+  },
+  {
+    "propertyId": 16,
+    "name": "Imran Sheikh",
+    "rating": 4,
+    "text": "Great connectivity to the main road and the nearby market. Parking is easy even for visitors.",
+    "weeksAgo": 4
+  },
+  {
+    "propertyId": 16,
+    "name": "Sneha Joshi",
+    "rating": 3,
+    "text": "Nice property overall, though traffic near the main gate gets heavy in the evening.",
+    "weeksAgo": 6
+  },
+  {
+    "propertyId": 17,
+    "name": "Rahul Desai",
+    "rating": 4,
+    "text": "Great connectivity to the main road and the nearby market. Parking is easy even for visitors.",
+    "weeksAgo": 3
+  },
+  {
+    "propertyId": 17,
+    "name": "Ananya Gupta",
+    "rating": 4,
+    "text": "Good value compared with similar listings in the area. The construction quality looks solid.",
+    "weeksAgo": 5
+  },
+  {
+    "propertyId": 17,
+    "name": "Karan Malhotra",
+    "rating": 3,
+    "text": "The layout is practical. Maintenance charges are slightly high, but the amenities are decent.",
+    "weeksAgo": 7
+  },
+  {
+    "propertyId": 17,
+    "name": "Pooja Bansal",
+    "rating": 4,
+    "text": "Visited on a weekend and the property matched the photos. The neighbourhood feels safe and the building is well maintained.",
+    "weeksAgo": 9
+  },
+  {
+    "propertyId": 18,
+    "name": "Simran Kaur",
+    "rating": 4,
+    "text": "Good value compared with similar listings in the area. The construction quality looks solid.",
+    "weeksAgo": 1
+  },
+  {
+    "propertyId": 18,
+    "name": "Vikram Rao",
+    "rating": 4,
+    "text": "Calm surroundings with schools and a hospital close by. I would recommend it for families.",
+    "weeksAgo": 3
+  },
+  {
+    "propertyId": 18,
+    "name": "Meera Iyer",
+    "rating": 3,
+    "text": "Good location. Rooms are a little smaller than expected, but the finishing is fine.",
+    "weeksAgo": 5
+  },
+  {
+    "propertyId": 18,
+    "name": "Rahul Desai",
+    "rating": 4,
+    "text": "Good natural light and ventilation. The agent was prompt and answered every question about documents.",
+    "weeksAgo": 7
+  }
+]

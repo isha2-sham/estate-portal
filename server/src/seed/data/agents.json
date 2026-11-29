@@ -1,0 +1,38 @@
+[
+  {
+    "code": "a1",
+    "name": "Rohit Mehta",
+    "phone": "+91 98290 11001",
+    "email": "rohit@nestfinder.demo",
+    "rating": 4.8,
+    "deals": 126,
+    "photo": "https://i.pravatar.cc/150?img=12"
+  },
+  {
+    "code": "a2",
+    "name": "Neha Kapoor",
+    "phone": "+91 98290 22002",
+    "email": "neha@nestfinder.demo",
+    "rating": 4.7,
+    "deals": 98,
+    "photo": "https://i.pravatar.cc/150?img=47"
+  },
+  {
+    "code": "a3",
+    "name": "Arjun Singh",
+    "phone": "+91 98290 33003",
+    "email": "arjun@nestfinder.demo",
+    "rating": 4.5,
+    "deals": 74,
+    "photo": "https://i.pravatar.cc/150?img=33"
+  },
+  {
+    "code": "a4",
+    "name": "Priya Nair",
+    "phone": "+91 98290 44004",
+    "email": "priya@nestfinder.demo",
+    "rating": 4.9,
+    "deals": 152,
+    "photo": "https://i.pravatar.cc/150?img=45"
+  }
+]
