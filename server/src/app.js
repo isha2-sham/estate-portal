@@ -16,6 +16,7 @@ import miscRoutes from './routes/misc.js'
 
 export function createApp() {
   const app = express()
+  app.set('trust proxy', 1)
   app.disable('x-powered-by')
   app.use(helmet({ crossOriginResourcePolicy: { policy: 'cross-origin' }, contentSecurityPolicy: false }))
   app.use(cors({ origin: clientOrigins, allowedHeaders: ['Content-Type', 'x-visitor-id', 'x-admin-key'] }))
