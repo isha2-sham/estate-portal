@@ -1,13 +1,15 @@
-import 'dotenv/config';
-import { connectDB } from '../src/config/db.js';
-import app from '../src/app.js';
+import 'dotenv/config'
+import { connectDB } from '../src/config/db.js'
+import { env } from '../src/config/env.js'
+import { createApp } from '../src/app.js'
 
-let dbConnected = false;
+const app = createApp()
+let ready = null
 
 export default async function handler(req, res) {
-  if (!dbConnected) {
-    await connectDB();
-    dbConnected = true;
+  if (!ready) {
+    ready = connectDB(env.mongoUri)
   }
-  return app(req, res);
+  await ready
+  return app(req, res)
 }
